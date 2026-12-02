@@ -1,8 +1,12 @@
 {
-  "updated": "2026-12-01T05:58:53.729793-05:00Z",
+  "updated": "2026-12-02T03:28:44.114448-05:00Z",
   "metro": {
     "station": "Rosemont",
     "next_departures": [
+      "05:39",
+      "05:45",
+      "05:51",
+      "05:57",
       "06:03",
       "06:09",
       "06:15",
@@ -28,52 +32,48 @@
       "07:36",
       "07:39",
       "07:41",
-      "07:44",
-      "07:47",
-      "07:50",
-      "07:53",
-      "07:56"
+      "07:44"
     ],
-    "next_departure": "06:03",
-    "minutes_until": 5,
+    "next_departure": "05:39",
+    "minutes_until": 131,
     "line_color": "#D95700"
   },
   "assets": [
     {
       "symbol": "XEQT",
-      "price": 44.21,
-      "change_percent": 0.52,
+      "price": 44.48,
+      "change_percent": 0.61,
       "color": "blue"
     },
     {
       "symbol": "BTC",
-      "price": 61256.89,
-      "change_percent": 2.88,
+      "price": 60233.42,
+      "change_percent": 1.01,
       "color": "orange"
     },
     {
       "symbol": "GOLD",
-      "price": 3679.2,
-      "change_percent": 0.37,
+      "price": 3640.2,
+      "change_percent": 0.34,
       "color": "yellow"
     },
     {
       "symbol": "SPX",
-      "price": 7344.73,
-      "change_percent": 0.65,
+      "price": 7404.2,
+      "change_percent": 0.81,
       "color": "purple"
     }
   ],
   "market_open": false,
   "stock": {
     "symbol": "XEQT",
-    "price": 44.21,
-    "change_percent": 0.52,
+    "price": 44.48,
+    "change_percent": 0.61,
     "market_open": false
   },
   "time": {
-    "display": "05:58",
+    "display": "03:28",
     "timezone": "America/Montreal",
-    "date": "DEC 01"
+    "date": "DEC 02"
   }
 }
