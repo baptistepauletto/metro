@@ -1,79 +1,79 @@
 {
-  "updated": "2026-12-08T23:17:22.168606-05:00Z",
+  "updated": "2026-12-09T12:58:11.105258-05:00Z",
   "metro": {
     "station": "Rosemont",
     "next_departures": [
-      "23:21",
-      "23:28",
-      "23:36",
-      "23:44",
-      "23:52",
-      "00:00",
-      "00:08",
-      "00:16",
-      "00:24",
-      "00:32",
-      "00:40",
-      "00:48",
-      "05:39",
-      "05:45",
-      "05:51",
-      "05:57",
-      "06:03",
-      "06:09",
-      "06:15",
-      "06:21",
-      "06:27",
-      "06:32",
-      "06:37",
-      "06:42",
-      "06:47",
-      "06:51",
-      "06:55",
-      "06:59",
-      "07:03",
-      "07:07"
+      "13:01",
+      "13:07",
+      "13:13",
+      "13:19",
+      "13:25",
+      "13:31",
+      "13:37",
+      "13:43",
+      "13:49",
+      "13:55",
+      "14:01",
+      "14:07",
+      "14:13",
+      "14:19",
+      "14:25",
+      "14:31",
+      "14:37",
+      "14:43",
+      "14:49",
+      "14:55",
+      "15:01",
+      "15:07",
+      "15:12",
+      "15:17",
+      "15:22",
+      "15:27",
+      "15:32",
+      "15:37",
+      "15:41",
+      "15:45"
     ],
-    "next_departure": "23:21",
-    "minutes_until": 4,
+    "next_departure": "13:01",
+    "minutes_until": 3,
     "line_color": "#D95700"
   },
   "assets": [
     {
       "symbol": "XEQT",
-      "price": 44.16,
-      "change_percent": 0.33,
+      "price": 44.3,
+      "change_percent": 0.29,
       "color": "blue"
     },
     {
       "symbol": "BTC",
-      "price": 47360.06,
-      "change_percent": 0.14,
+      "price": 50844.93,
+      "change_percent": 7.51,
       "color": "orange"
     },
     {
       "symbol": "GOLD",
-      "price": 3803.9,
-      "change_percent": 0.18,
+      "price": 3809.9,
+      "change_percent": 0.34,
       "color": "yellow"
     },
     {
       "symbol": "SPX",
-      "price": 7257.08,
-      "change_percent": 0.48,
+      "price": 7238.23,
+      "change_percent": -0.26,
       "color": "purple"
     }
   ],
-  "market_open": false,
+  "market_open": true,
   "stock": {
     "symbol": "XEQT",
-    "price": 44.16,
-    "change_percent": 0.33,
-    "market_open": false
+    "price": 44.3,
+    "change_percent": 0.29,
+    "market_open": true
   },
   "time": {
-    "display": "23:17",
+    "display": "12:58",
     "timezone": "America/Montreal",
-    "date": "DEC 08"
+    "date": "DEC 09"
   }
 }
